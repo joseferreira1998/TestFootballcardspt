@@ -9,8 +9,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 35,
     badge: "Auto",
-    img: "images/rikishi50_front.jpg",
-    back: "images/rikishi50_back.jpg",
+    img: "Images/rikishi50_front.jpg",
+    back: "Images/rikishi50_back.jpg",
     slug: "rikishi50"
   },
     {
@@ -22,8 +22,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
-    img: "images/rikishi75_front.jpg",
-    back: "images/rikishi75_back.jpg",
+    img: "Images/rikishi75_front.jpg",
+    back: "Images/rikishi75_back.jpg",
     slug: "rikishi75"
   },
     {
@@ -35,8 +35,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
-    img: "images/123auto_front.jpg",
-    back: "images/123auto_back.jpg",
+    img: "Images/123auto_front.jpg",
+    back: "Images/123auto_back.jpg",
     slug: "123Kid50"
   },
   {
@@ -48,8 +48,8 @@ const cards = [
     set: "WWWE Panini Revolution 2022",
     price: 30,
     badge: "Auto",
-    img: "images/kofiauto_front.jpg",
-    back: "images/kofiauto_back.jpg",
+    img: "Images/kofiauto_front.jpg",
+    back: "Images/kofiauto_back.jpg",
     slug: "Kofi99"
   },
   // PSA 
@@ -63,8 +63,8 @@ const cards = [
     price: 50,
     sold: false,
     badge: "Auto PSA · /175",
-    img: "images/naomi_front.jpeg",
-    back: "images/naomi_back.jpeg",
+    img: "Images/naomi_front.jpeg",
+    back: "Images/naomi_back.jpeg",
     slug: "naomipsa"
   },
   {
@@ -77,8 +77,8 @@ const cards = [
     price: 50,
     sold: false,
     badge: "PSA · /5",
-    img: "images/braun_front.jpeg",
-    back: "images/braun_back.jpeg",
+    img: "Images/braun_front.jpeg",
+    back: "Images/braun_back.jpeg",
     slug: "braunpsa"
   },
   {
@@ -91,8 +91,8 @@ const cards = [
     price: 45,
     sold: false,
     badge: "PSA · /150",
-    img: "images/becky_front.jpeg",
-    back: "images/becky_back.jpeg",
+    img: "Images/becky_front.jpeg",
+    back: "Images/becky_back.jpeg",
     slug: "beckypsa"
   },
   {
@@ -105,8 +105,8 @@ const cards = [
     price: 45,
     sold: false,
     badge: "PSA · /5",
-    img: "images/nia_front.jpeg",
-    back: "images/nia_back.jpeg",
+    img: "Images/nia_front.jpeg",
+    back: "Images/nia_back.jpeg",
     slug: "niapsa"
   },
   // LENDAS
@@ -120,8 +120,8 @@ const cards = [
     price: 10,
     sold: false,
     badge: "Lenda",
-    img: "images/riquelme_front.jpg",
-    back: "images/riquelme_back.jpg",
+    img: "Images/riquelme_front.jpg",
+    back: "Images/riquelme_back.jpg",
     slug: "riquelme"
   },
   // NUMERADAS
@@ -135,8 +135,8 @@ const cards = [
     price: 10,
     sold: false,
     badge: "Lenda",
-    img: "images/riquelme_front.jpg",
-    back: "images/riquelme_back.jpg",
+    img: "Images/riquelme_front.jpg",
+    back: "Images/riquelme_back.jpg",
     slug: "riquelme"
   }
 ];
