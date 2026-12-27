@@ -3,7 +3,7 @@ const cards = [
   {
     cat: ["autos"],
     name: "Rikishi",
-    detail: "Auto  · /50",
+    detail: "Auto  · Numerada /50",
     club: "Lenda",
     numbered: true,
     set: "WWWE Topps Decades 2026",
@@ -16,7 +16,7 @@ const cards = [
     {
     cat: ["autos"],
     name: "Rikishi",
-    detail: "Auto  · /75",
+    detail: "Auto  · Numerada /75",
     club: "Lenda",
     numbered: true,
     set: "WWWE Topps Decades 2026",
@@ -29,7 +29,7 @@ const cards = [
     {
     cat: ["autos"],
     name: "1-2-3 Kid",
-    detail: "Auto  · /50",
+    detail: "Auto  · Numerada /50",
     club: "Lenda",
     numbered: true,
     set: "WWWE Topps Decades 2026",
@@ -42,7 +42,7 @@ const cards = [
   {
     cat: ["autos"],
     name: "Kofi Kingston",
-    detail: "Auto  · /99",
+    detail: "Auto  · Numerada /99",
     club: "Superstar",
     numbered: true,
     set: "WWWE Panini Revolution 2022",
@@ -56,7 +56,7 @@ const cards = [
   {
     cat: ["psa"],
     name: "Naomi",
-    detail: "Auto · PSA 9 · Numerada a /175",
+    detail: "Auto · PSA 9 · Numerada /175",
     club: "Diva",
     numbered: true,
     set: "Topps Chrome WWE 2025",
@@ -70,7 +70,7 @@ const cards = [
   {
     cat: ["psa"],
     name: "Braun Strowman",
-    detail: "PSA 9 · Numerada a /5",
+    detail: "PSA 9 · Numerada /5",
     club: "Superstar",
     numbered: true,
     set: "Topps Chrome WWE 2025",
@@ -84,7 +84,7 @@ const cards = [
   {
     cat: ["psa"],
     name: "Becky Lynch",
-    detail: "PSA 9 · Numerada a /150",
+    detail: "PSA 9 · Numerada /150",
     club: "Diva",
     numbered: true,
     set: "Topps Chrome WWE 2025",
@@ -98,7 +98,7 @@ const cards = [
   {
     cat: ["psa"],
     name: "Nia Jax",
-    detail: "PSA 9 · Numerada a /99",
+    detail: "PSA 9 · Numerada /99",
     club: "Diva",
     numbered: true,
     set: "Topps Chrome WWE 2025",
@@ -111,32 +111,32 @@ const cards = [
   },
   // LENDAS
   {
-    cat: ["lendas"],
-    name: "Juan Román Riquelme",
-    detail: "Lenda",
-    club: "Argentina",
+    cat: ["numeradas"],
+    name: "Bret Hitman Hart",
+    detail: "Numerada /50",
+    club: "Lenda",
     numbered: false,
-    set: "Futera Unique 2023",
+    set: "WWE Topps Decades 2026",
     price: 10,
     sold: false,
     badge: "Lenda",
-    img: "Images/riquelme_front.jpeg",
-    back: "Images/riquelme_back.jpeg",
-    slug: "riquelme"
+    img: "Images/bret50_front.jpeg",
+    back: "Images/bret50_back.jpeg",
+    slug: "bret501"
   },
   // NUMERADAS
   {
     cat: ["numeradas"],
-    name: "Juan Román Riquelme",
-    detail: "Numerada",
-    club: "Argentina",
+    name: "Bret Hitman Hart",
+    detail: "Numerada /50",
+    club: "Lenda",
     numbered: false,
-    set: "Futera Unique 2023",
+    set: "WWE Topps Decades 2026",
     price: 10,
     sold: false,
     badge: "Lenda",
-    img: "Images/riquelme_front.jpeg",
-    back: "Images/riquelme_back.jpeg",
-    slug: "riquelme"
+    img: "Images/bret50_front.jpeg",
+    back: "Images/bret50_back.jpeg",
+    slug: "bret50"
   }
 ];
