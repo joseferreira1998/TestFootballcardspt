@@ -447,7 +447,7 @@
 <section class="hero">
   <p class="hero-eyebrow">🇵🇹 · Envio Nacional e Internacional</p>
   <h1>Cartas<br><em>à Venda</em></h1>
-  <p class="hero-sub">Cartas autografadas, patches, rookies e lendas do futebol mundial. Todas as cartas publicadas encontram-se em excelente estado.</p>
+  <p class="hero-sub">Cartas autografadas, patches, rookies e lendas da WWE. Todas as cartas publicadas encontram-se em excelente estado.</p>
   <div class="hero-stats">
     <div class="stat"><div class="stat-num" id="stat-total">-</div><div class="stat-label">Cartas</div></div>
     <div class="stat"><div class="stat-num" id="stat-autos">-</div><div class="stat-label">Autos</div></div>
@@ -461,18 +461,8 @@
     <button class="filter-btn active" data-cat="all">Todos</button>
     <button class="filter-btn" data-cat="autos">Autos</button>
     <button class="filter-btn" data-cat="psa">PSA</button>
-    <button class="filter-btn" data-cat="patches">Patches</button>
-    <button class="filter-btn" data-cat="ronaldo">Ronaldo</button>
-    <button class="filter-btn" data-cat="yamal">Yamal</button>    
-    <button class="filter-btn" data-cat="messi">Messi</button>
-    <button class="filter-btn" data-cat="project22">Topps Project 22</button>
-    <button class="filter-btn" data-cat="ronaldinho">Ronaldinho</button>
-    <button class="filter-btn" data-cat="fenomeno">R. Fenómeno</button>
-    <button class="filter-btn" data-cat="rookies">Rookies</button>
     <button class="filter-btn" data-cat="lendas">Lendas</button>
-    <button class="filter-btn" data-cat="nba">NBA</button>
-    <button class="filter-btn" data-cat="ufc">UFC</button>
-    <button class="filter-btn" data-cat="diversas">Diversas</button>
+    <button class="filter-btn" data-cat="numeradas">Numeradas</button>
   </div>
 </div>
 
@@ -513,18 +503,8 @@ function renderCards(filter) {
     const cats = [
       { id: 'autos', label: 'Autos' },
       { id: 'psa', label: 'PSA' },
-      { id: 'patches', label: 'Patches' },
-      { id: 'ronaldo', label: 'Cristiano Ronaldo' },
-      { id: 'yamal', label: 'Yamal' },
-      { id: 'messi', label: 'Messi' },
-      { id: 'project22', label: 'Topps Project 22' },
-      { id: 'ronaldinho', label: 'Ronaldinho' },
-      { id: 'fenomeno', label: 'Ronaldo Fenómeno' },
-      { id: 'rookies', label: 'Rookies Internacionais' },
       { id: 'lendas', label: 'Lendas' },
-      { id: 'nba', label: 'NBA' },
-      { id: 'ufc', label: 'UFC' },
-      { id: 'diversas', label: 'Diversas' },
+      { id: 'Numeradas', label: 'Numeradas' },
     ];
     cats.forEach(cat => {
       const catCards = cards.filter(c => c.cat.includes(cat.id));
