@@ -7,11 +7,37 @@ const cards = [
     club: "Lenda",
     numbered: true,
     set: "WWWE Topps Decades 2026",
-    price: 35,
+    price: 40,
     badge: "Auto",
     img: "Images/rikishi50_front.jpeg",
     back: "Images/rikishi50_back.jpeg",
     slug: "rikishi50"
+  },
+   {
+    cat: ["autos"],
+    name: "Jacob Fatu",
+    detail: "Auto",
+    club: "Superstar",
+    numbered: false,
+    set: "WWWE Topps Chrome 2025",
+    price: 30,
+    badge: "Auto",
+    img: "Images/fatuauto_front.jpeg",
+    back: "Images/fatuauto_back.jpeg",
+    slug: "fatuauto"
+  },
+   {
+    cat: ["autos"],
+    name: "X-Pac · Numerada /199",
+    detail: "Auto",
+    club: "Lenda",
+    numbered: true,
+    set: "WWWE Topps Universe 2026",
+    price: 30,
+    badge: "Auto",
+    img: "Images/xpacauto_front.jpeg",
+    back: "Images/xpacauto_back.jpeg",
+    slug: "xpacauto"
   },
     {
     cat: ["autos"],
@@ -33,7 +59,7 @@ const cards = [
     club: "Lenda",
     numbered: true,
     set: "WWWE Topps Decades 2026",
-    price: 30,
+    price: 35,
     badge: "Auto",
     img: "Images/123auto_front.jpeg",
     back: "Images/123auto_back.jpeg",
@@ -112,17 +138,17 @@ const cards = [
   // LENDAS
   {
     cat: ["lendas"],
-    name: "Bret Hitman Hart",
-    detail: "Numerada /50",
+    name: "Hulk Hogan",
+    detail: "Insert",
     club: "Lenda",
     numbered: false,
     set: "WWE Topps Decades 2026",
-    price: 10,
+    price: 5,
     sold: false,
     badge: "Lenda",
-    img: "Images/bret50_front.jpeg",
-    back: "Images/bret50_back.jpeg",
-    slug: "bret501"
+    img: "Images/hoganins_front.jpeg",
+    back: "Images/hoganins_back.jpeg",
+    slug: "hoganins"
   },
   // NUMERADAS
   {
@@ -130,7 +156,7 @@ const cards = [
     name: "Bret Hitman Hart",
     detail: "Numerada /50",
     club: "Lenda",
-    numbered: false,
+    numbered: true,
     set: "WWE Topps Decades 2026",
     price: 10,
     sold: false,
