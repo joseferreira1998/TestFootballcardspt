@@ -184,7 +184,7 @@ const cards = [
     club: "Lenda",
     numbered: true,
     set: "WWE Topps Decades 2026",
-    price: 10,
+    price: 15,
     sold: false,
     badge: "Lenda",
     img: "Images/bret50_front.jpeg",
