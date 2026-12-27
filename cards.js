@@ -6,7 +6,7 @@ const cards = [
     detail: "Auto  · /50",
     club: "Lenda",
     numbered: true,
-    set: "WWWE Topps Decades",
+    set: "WWWE Topps Decades 2026",
     price: 35,
     badge: "Auto",
     img: "images/pirlo_front.jpg",
@@ -19,7 +19,7 @@ const cards = [
     detail: "Auto  · /75",
     club: "Lenda",
     numbered: true,
-    set: "WWWE Topps Decades",
+    set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
     img: "images/pirlo_front.jpg",
@@ -32,7 +32,7 @@ const cards = [
     detail: "Auto  · /50",
     club: "Lenda",
     numbered: true,
-    set: "WWWE Topps Decades",
+    set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
     img: "images/pirlo_front.jpg",
@@ -45,7 +45,7 @@ const cards = [
     detail: "Auto  · /99",
     club: "Superstar",
     numbered: true,
-    set: "WWWE Panini Revolution",
+    set: "WWWE Panini Revolution 2022",
     price: 30,
     badge: "Auto",
     img: "images/pirlo_front.jpg",
@@ -53,20 +53,6 @@ const cards = [
     slug: "Kofi99"
   },
   // PSA 
-  {
-    cat: ["psa"],
-    name: "Lampard",
-    detail: "PSA 8",
-    club: "Chelsea",
-    numbered: false,
-    set: "Topps Icon 2022",
-    price: 30,
-    sold: false,
-    badge: "PSA",
-    img: "images/lampard_front.jpeg",
-    back: "images/lampard_back.jpeg",
-    slug: "lampard"
-  },
   {
     cat: ["psa"],
     name: "Naomi",
@@ -79,7 +65,7 @@ const cards = [
     badge: "Auto PSA · /175",
     img: "images/naomi_front.jpeg",
     back: "images/naomi_back.jpeg",
-    slug: "naomi"
+    slug: "naomipsa"
   },
   {
     cat: ["psa"],
@@ -93,7 +79,7 @@ const cards = [
     badge: "PSA · /5",
     img: "images/braun_front.jpeg",
     back: "images/braun_back.jpeg",
-    slug: "braun"
+    slug: "braunpsa"
   },
   {
     cat: ["psa"],
@@ -107,7 +93,7 @@ const cards = [
     badge: "PSA · /150",
     img: "images/becky_front.jpeg",
     back: "images/becky_back.jpeg",
-    slug: "becky"
+    slug: "beckypsa"
   },
   {
     cat: ["psa"],
@@ -121,7 +107,7 @@ const cards = [
     badge: "PSA · /5",
     img: "images/nia_front.jpeg",
     back: "images/nia_back.jpeg",
-    slug: "nia"
+    slug: "niapsa"
   },
   // PATCHES
   {
@@ -137,35 +123,6 @@ const cards = [
     img: "images/vitinha_front.jpg",
     back: "images/vitinha_back.jpg",
     slug: "vitinha"
-  },
-  // PORTUGUESES
-  {
-    cat: ["portugueses"],
-    name: "Rodrigo Mora",
-    detail: "Rookie RC Skillset",
-    club: "FC Porto",
-    numbered: false,
-    set: "Topps Finest UCC 2024-25",
-    price: 10,
-    sold: false,
-    badge: "Rookie",
-    img: "images/mora_front.jpg",
-    back: "images/mora_back.jpg",
-    slug: "mora"
-  },
-  {
-    cat: ["portugueses"],
-    name: "Geovany Quenda",
-    detail: "Rookie RC Skillset · Numerada a /299",
-    club: "Sporting CP",
-    numbered: true,
-    set: "Topps Finest UCC 2024-25",
-    price: 15,
-    sold: false,
-    badge: "Rookie · /299",
-    img: "images/quenda_front.jpg",
-    back: "images/quenda_back.jpg",
-    slug: "quenda"
   },
   // RONALDO
   {
