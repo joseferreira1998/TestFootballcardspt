@@ -9,8 +9,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 35,
     badge: "Auto",
-    img: "Images/rikishi50_front.jpg",
-    back: "Images/rikishi50_back.jpg",
+    img: "Images/rikishi50_front.jpeg",
+    back: "Images/rikishi50_back.jpeg",
     slug: "rikishi50"
   },
     {
@@ -22,8 +22,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
-    img: "Images/rikishi75_front.jpg",
-    back: "Images/rikishi75_back.jpg",
+    img: "Images/rikishi75_front.jpeg",
+    back: "Images/rikishi75_back.jpeg",
     slug: "rikishi75"
   },
     {
@@ -35,8 +35,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
-    img: "Images/123auto_front.jpg",
-    back: "Images/123auto_back.jpg",
+    img: "Images/123auto_front.jpeg",
+    back: "Images/123auto_back.jpeg",
     slug: "123Kid50"
   },
   {
@@ -48,8 +48,8 @@ const cards = [
     set: "WWWE Panini Revolution 2022",
     price: 30,
     badge: "Auto",
-    img: "Images/kofiauto_front.jpg",
-    back: "Images/kofiauto_back.jpg",
+    img: "Images/kofiauto_front.jpeg",
+    back: "Images/kofiauto_back.jpeg",
     slug: "Kofi99"
   },
   // PSA 
@@ -120,8 +120,8 @@ const cards = [
     price: 10,
     sold: false,
     badge: "Lenda",
-    img: "Images/riquelme_front.jpg",
-    back: "Images/riquelme_back.jpg",
+    img: "Images/riquelme_front.jpeg",
+    back: "Images/riquelme_back.jpeg",
     slug: "riquelme"
   },
   // NUMERADAS
@@ -135,8 +135,8 @@ const cards = [
     price: 10,
     sold: false,
     badge: "Lenda",
-    img: "Images/riquelme_front.jpg",
-    back: "Images/riquelme_back.jpg",
+    img: "Images/riquelme_front.jpeg",
+    back: "Images/riquelme_back.jpeg",
     slug: "riquelme"
   }
 ];
