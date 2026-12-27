@@ -78,6 +78,32 @@ const cards = [
     back: "Images/kofiauto_back.jpeg",
     slug: "Kofi99"
   },
+  {
+    cat: ["autos"],
+    name: "Faarooq",
+    detail: "Auto  · Numerada /75",
+    club: "Lenda",
+    numbered: true,
+    set: "WWWE Topps Decades 2026",
+    price: 25,
+    badge: "Auto",
+    img: "Images/faarooqauto_front.jpeg",
+    back: "Images/faarooqauto_back.jpeg",
+    slug: "faarooqauto"
+  },
+    {
+    cat: ["autos"],
+    name: "Xavier Woods",
+    detail: "Auto",
+    club: "Superstar",
+    numbered: true,
+    set: "WWWE Panini Donruss Elite 2023",
+    price: 30,
+    badge: "Auto",
+    img: "Images/xavierauto_front.jpeg",
+    back: "Images/xavierauto_back.jpeg",
+    slug: "xavierauto"
+  },
   // PSA 
   {
     cat: ["psa"],
