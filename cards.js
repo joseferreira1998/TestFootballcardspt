@@ -111,7 +111,7 @@ const cards = [
   },
   // LENDAS
   {
-    cat: ["numeradas"],
+    cat: ["lendas"],
     name: "Bret Hitman Hart",
     detail: "Numerada /50",
     club: "Lenda",
