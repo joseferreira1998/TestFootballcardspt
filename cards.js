@@ -9,8 +9,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 35,
     badge: "Auto",
-    img: "images/pirlo_front.jpg",
-    back: "images/pirlo_back.jpg",
+    img: "images/rikishi50_front.jpg",
+    back: "images/rikishi50_back.jpg",
     slug: "rikishi50"
   },
     {
@@ -22,8 +22,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
-    img: "images/pirlo_front.jpg",
-    back: "images/pirlo_back.jpg",
+    img: "images/rikishi75_front.jpg",
+    back: "images/rikishi75_back.jpg",
     slug: "rikishi75"
   },
     {
@@ -35,8 +35,8 @@ const cards = [
     set: "WWWE Topps Decades 2026",
     price: 30,
     badge: "Auto",
-    img: "images/pirlo_front.jpg",
-    back: "images/pirlo_back.jpg",
+    img: "images/123auto_front.jpg",
+    back: "images/123auto_back.jpg",
     slug: "123Kid50"
   },
   {
@@ -48,8 +48,8 @@ const cards = [
     set: "WWWE Panini Revolution 2022",
     price: 30,
     badge: "Auto",
-    img: "images/pirlo_front.jpg",
-    back: "images/pirlo_back.jpg",
+    img: "images/kofiauto_front.jpg",
+    back: "images/kofiauto_back.jpg",
     slug: "Kofi99"
   },
   // PSA 
