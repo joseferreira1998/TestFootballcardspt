@@ -2,31 +2,27 @@ const cards = [
   // AUTOS
   {
     cat: ["autos"],
-    name: "Carlos Tévez",
-    detail: "Auto, Dual Patch e Numerada a /36",
-    club: "Argentina",
-    numbered: true,
-    set: "Topps Argentina FansMall",
-    price: 90,
-    sold: false,
-    badge: "Auto · Patch · /36",
-    img: "images/tevez_front.jpg",
-    back: "images/tevez_back.jpg",
-    slug: "tevez"
-  },
-  {
-    cat: ["autos"],
-    name: "Andrea Pirlo",
-    detail: "Signature Series · Auto",
+    name: "Rikishi",
+    detail: "Auto  · /50",
     club: "Itália",
-    numbered: false,
-    set: "Panini Donruss 2024-25",
-    price: 70,
-    sold: false,
+    numbered: true,
+    set: "WWWE Topps Decades",
     badge: "Auto",
     img: "images/pirlo_front.jpg",
     back: "images/pirlo_back.jpg",
-    slug: "pirlo"
+    slug: "rikishi50"
+  },
+    {
+    cat: ["autos"],
+    name: "Rikishi",
+    detail: "Auto  · /75",
+    club: "Itália",
+    numbered: true,
+    set: "WWWE Topps Decades",
+    badge: "Auto",
+    img: "images/pirlo_front.jpg",
+    back: "images/pirlo_back.jpg",
+    slug: "rikishi75"
   },
   {
     cat: ["autos"],
