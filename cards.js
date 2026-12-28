@@ -163,7 +163,7 @@ const cards = [
   },
   // LENDAS
   {
-    cat: ["lendas"],
+    cat: ["inserts"],
     name: "Hulk Hogan",
     detail: "Insert",
     club: "Lenda",
@@ -171,7 +171,7 @@ const cards = [
     set: "WWE Topps Decades 2026",
     price: 5,
     sold: false,
-    badge: "Lenda",
+    badge: "Insert",
     img: "Images/hoganins_front.jpeg",
     back: "Images/hoganins_back.jpeg",
     slug: "hoganins"
@@ -190,5 +190,48 @@ const cards = [
     img: "Images/bret50_front.jpeg",
     back: "Images/bret50_back.jpeg",
     slug: "bret50"
+  },
+  // VINTAGE
+  {
+    cat: ["vintage"],
+    name: "Skinner",
+    detail: "Vintage",
+    club: "Lenda",
+    numbered: false,
+    set: "WWF Merlin 1991",
+    price: 5,
+    sold: false,
+    badge: "Vintage",
+    img: "Images/bret50_front.jpeg",
+    back: "Images/bret50_back.jpeg",
+    slug: "skinner"
+  },
+    {
+    cat: ["vintage"],
+    name: "Jim 'The Anvil' Neidhart",
+    detail: "Vintage",
+    club: "Lenda",
+    numbered: false,
+    set: "WWF Merlin 1991",
+    price: 5,
+    sold: false,
+    badge: "Vintage",
+    img: "Images/bret50_front.jpeg",
+    back: "Images/bret50_back.jpeg",
+    slug: "theanvil"
+  },
+    {
+    cat: ["vintage"],
+    name: "The Nasty Boys",
+    detail: "Vintage",
+    club: "Lenda",
+    numbered: false,
+    set: "WWF Merlin 1991",
+    price: 5,
+    sold: false,
+    badge: "Vintage",
+    img: "Images/bret50_front.jpeg",
+    back: "Images/bret50_back.jpeg",
+    slug: "nastyboys"
   }
 ];
