@@ -186,7 +186,7 @@ const cards = [
     set: "WWE Topps Decades 2026",
     price: 15,
     sold: false,
-    badge: "Lenda",
+    badge: "Numerada",
     img: "Images/bret50_front.jpeg",
     back: "Images/bret50_back.jpeg",
     slug: "bret50"
