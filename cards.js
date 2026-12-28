@@ -161,7 +161,7 @@ const cards = [
     back: "Images/nia_back.jpeg",
     slug: "niapsa"
   },
-  // LENDAS
+  // INSERTS
   {
     cat: ["inserts"],
     name: "Hulk Hogan",
