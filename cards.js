@@ -191,6 +191,34 @@ const cards = [
     back: "Images/bret50_back.jpeg",
     slug: "bret50"
   },
+    {
+    cat: ["numeradas"],
+    name: "Rikishi",
+    detail: "Numerada /99",
+    club: "Lenda",
+    numbered: true,
+    set: "WWE Panini Select 2024",
+    price: 5,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/rikishi99_front.jpeg",
+    back: "Images/rikishi99_back.jpeg",
+    slug: "rikishi99"
+  },
+    {
+    cat: ["numeradas"],
+    name: "Brother Love",
+    detail: "Numerada /99",
+    club: "Lenda",
+    numbered: true,
+    set: "WWE Panini Prizm 2024",
+    price: 15,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/dude99_front.jpeg",
+    back: "Images/dude99_back.jpeg",
+    slug: "dude99"
+  },
   // VINTAGE
   {
     cat: ["vintage"],
@@ -202,8 +230,8 @@ const cards = [
     price: 5,
     sold: false,
     badge: "Vintage",
-    img: "Images/bret50_front.jpeg",
-    back: "Images/bret50_back.jpeg",
+    img: "Images/skinner_front.jpeg",
+    back: "Images/skinner_back.jpeg",
     slug: "skinner"
   },
     {
@@ -216,8 +244,8 @@ const cards = [
     price: 5,
     sold: false,
     badge: "Vintage",
-    img: "Images/bret50_front.jpeg",
-    back: "Images/bret50_back.jpeg",
+    img: "Images/jimanvil_front.jpeg",
+    back: "Images/jimanvil_back.jpeg",
     slug: "theanvil"
   },
     {
@@ -230,8 +258,8 @@ const cards = [
     price: 5,
     sold: false,
     badge: "Vintage",
-    img: "Images/bret50_front.jpeg",
-    back: "Images/bret50_back.jpeg",
+    img: "Images/nasty_front.jpeg",
+    back: "Images/nasty_back.jpeg",
     slug: "nastyboys"
   }
 ];
