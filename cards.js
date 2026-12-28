@@ -261,6 +261,20 @@ const cards = [
     back: "Images/tatanka99_back.jpeg",
     slug: "tatanka99"
   },
+    {
+    cat: ["numeradas"],
+    name: "Otis",
+    detail: "Numerada /99",
+    club: "Superstar",
+    numbered: true,
+    set: "WWE Panini Prizm 2024",
+    price: 5,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/otis99_front.jpeg",
+    back: "Images/otis99_back.jpeg",
+    slug: "otis99"
+  },
   // VINTAGE
   {
     cat: ["vintage"],
