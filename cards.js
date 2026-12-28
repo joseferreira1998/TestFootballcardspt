@@ -401,6 +401,34 @@ const cards = [
     back: "Images/pillman75_back.jpeg",
     slug: "pillman75"
   },
+    {
+    cat: ["numeradas"],
+    name: "Baron Corbin",
+    detail: "Numerada /149",
+    club: "Superstar",
+    numbered: true,
+    set: "WWE Panini Revolution 2023",
+    price: 5,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/baron99_front.jpeg",
+    back: "Images/baron99_back.jpeg",
+    slug: "baron149"
+  },
+    {
+    cat: ["numeradas"],
+    name: "Superstar Billy Graham",
+    detail: "Numerada /99",
+    club: "Lenda",
+    numbered: true,
+    set: "WWE Panini Select 2024",
+    price: 5,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/billy99_front.jpeg",
+    back: "Images/billy99_back.jpeg",
+    slug: "bily99"
+  },
   // VINTAGE
   {
     cat: ["vintage"],
