@@ -1,6 +1,6 @@
 'use strict';
-const WA = '351919162715'; // alterar se necessário
-const categories = ['autos','psa','lendas','numeradas'];
+const WA = '+351919162715';
+const categories = ['autos','psa','numeradas','inserts','vintage'];
 const euro = n => new Intl.NumberFormat('pt-PT',{style:'currency',currency:'EUR'}).format(n);
 const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
