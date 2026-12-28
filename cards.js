@@ -161,6 +161,20 @@ const cards = [
     back: "Images/nia_back.jpeg",
     slug: "niapsa"
   },
+  {
+    cat: ["psa"],
+    name: "Duke Hudson",
+    detail: "PSA 10 · Auto · Numerada /175",
+    club: "Superstar",
+    numbered: true,
+    set: "Topps Chrome WWE 2025",
+    price: 30,
+    sold: false,
+    badge: "PSA · Auto · /175",
+    img: "Images/dukepsa_front.jpeg",
+    back: "Images/dukepsa_back.jpeg",
+    slug: "dukepsa"
+  },
   // INSERTS
   {
     cat: ["inserts"],
@@ -175,6 +189,90 @@ const cards = [
     img: "Images/hoganins_front.jpeg",
     back: "Images/hoganins_back.jpeg",
     slug: "hoganins"
+  },
+    {
+    cat: ["inserts"],
+    name: "Rob Van Dam",
+    detail: "Insert",
+    club: "Lenda",
+    numbered: false,
+    set: "WWE Topps Decades 2026",
+    price: 5,
+    sold: false,
+    badge: "Insert",
+    img: "Images/rvdins_front.jpeg",
+    back: "Images/rvdins_back.jpeg",
+    slug: "rvdins"
+  },
+    {
+    cat: ["inserts"],
+    name: "Stephanie McMahon",
+    detail: "Insert",
+    club: "Lenda",
+    numbered: false,
+    set: "WWE Topps Decades 2026",
+    price: 5,
+    sold: false,
+    badge: "Insert",
+    img: "Images/steph_front.jpeg",
+    back: "Images/steph_back.jpeg",
+    slug: "stephins"
+  },
+    {
+    cat: ["inserts"],
+    name: "Dusty Rhodes",
+    detail: "Insert",
+    club: "Lenda",
+    numbered: false,
+    set: "WWE Topps Decades 2026",
+    price: 5,
+    sold: false,
+    badge: "Insert",
+    img: "Images/dusty_front.jpeg",
+    back: "Images/dusty_back.jpeg",
+    slug: "dustyins"
+  },
+      {
+    cat: ["inserts"],
+    name: "Becky Lynch",
+    detail: "Insert",
+    club: "Diva",
+    numbered: false,
+    set: "WWE Topps Chrome 2026",
+    price: 5,
+    sold: false,
+    badge: "Insert",
+    img: "Images/beckyins_front.jpeg",
+    back: "Images/beckyins_back.jpeg",
+    slug: "beckyins"
+  },    
+    {
+    cat: ["inserts"],
+    name: "Sandman",
+    detail: "Insert",
+    club: "Lenda",
+    numbered: false,
+    set: "WWE Topps Decades 2026",
+    price: 5,
+    sold: false,
+    badge: "Insert",
+    img: "Images/sandman_front.jpeg",
+    back: "Images/sandman_back.jpeg",
+    slug: "sandmanins"
+  },    
+    {
+    cat: ["inserts"],
+    name: "Terry Funk",
+    detail: "Insert",
+    club: "Lenda",
+    numbered: false,
+    set: "WWE Topps Decades 2026",
+    price: 5,
+    sold: false,
+    badge: "Insert",
+    img: "Images/terry_front.jpeg",
+    back: "Images/terry_back.jpeg",
+    slug: "terryins"
   },
   // NUMERADAS
   {
@@ -274,6 +372,34 @@ const cards = [
     img: "Images/otis99_front.jpeg",
     back: "Images/otis99_back.jpeg",
     slug: "otis99"
+  },
+    {
+    cat: ["numeradas"],
+    name: "Steve Blackman",
+    detail: "Numerada /25",
+    club: "Lenda",
+    numbered: true,
+    set: "WWE Topps Decades 2026",
+    price: 15,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/blackman25_front.jpeg",
+    back: "Images/blackman25_back.jpeg",
+    slug: "blackman25"
+  },
+    {
+    cat: ["numeradas"],
+    name: "Brian Pillman",
+    detail: "Numerada /75",
+    club: "Lenda",
+    numbered: true,
+    set: "WWE Topps Decades 2026",
+    price: 10,
+    sold: false,
+    badge: "Numerada",
+    img: "Images/pillman75_front.jpeg",
+    back: "Images/pillman75_back.jpeg",
+    slug: "pillman75"
   },
   // VINTAGE
   {
