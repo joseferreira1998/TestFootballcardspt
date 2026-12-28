@@ -219,7 +219,6 @@ const cards = [
     back: "Images/dude99_back.jpeg",
     slug: "dude99"
   },
-  ,
     {
     cat: ["numeradas"],
     name: "Triple H",
@@ -234,7 +233,6 @@ const cards = [
     back: "Images/tripleh75_back.jpeg",
     slug: "tripleh75"
   },
-  ,
     {
     cat: ["numeradas"],
     name: "Hulk Hogan",
@@ -249,7 +247,6 @@ const cards = [
     back: "Images/hogan75_back.jpeg",
     slug: "hogan75"
   },
-  ,
     {
     cat: ["numeradas"],
     name: "Tatanka",
